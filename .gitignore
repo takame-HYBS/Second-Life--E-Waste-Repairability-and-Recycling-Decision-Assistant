@@ -1,0 +1,12 @@
+node_modules
+.env
+server/data/
+server/uploads/*
+!server/uploads/.gitkeep
+client/dist
+# Firebase secrets and local settings: never upload these
+server/serviceAccountKey.json
+*serviceAccount*.json
+*-firebase-adminsdk-*.json
+server/.env
+client/.env
