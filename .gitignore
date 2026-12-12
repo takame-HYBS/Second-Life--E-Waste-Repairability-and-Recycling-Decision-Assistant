@@ -8,4 +8,5 @@ client/dist
 server/serviceAccountKey.json
 *serviceAccount*.json
 *-firebase-adminsdk-*.json
+server/.env
 client/.env
